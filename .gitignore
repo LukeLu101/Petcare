@@ -1,0 +1,32 @@
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+pnpm-lock.yaml
+package-lock.json
+
+# build / caches
+.expo/
+.expo-shared/
+dist/
+build/
+android/
+ios/
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
